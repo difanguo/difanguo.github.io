@@ -65,6 +65,9 @@
                         <a class="nav-link me-lg-3" href="#publications">PUBLICATIONS</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#funding">FUNDING</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link me-lg-3" href="#conference">CONFERENCES</a>
                     </li>
                 </ul>
@@ -125,6 +128,23 @@
         </div>
     </section>
 
+    <!-- Funding - Gray -->
+    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="funding">
+        <div class="container px-5">
+            <header>
+                <h2 id="funding-subtitle"><i class="bi bi-cash-coin"></i>&nbsp;FUNDING</h2>
+            </header>
+            <div class="main-body" id="funding-md">
+                <div class="text-center py-4">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p>Loading funding...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Conferences - Gray -->
     <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="conference">
         <div class="container px-5">
@@ -147,9 +167,9 @@
         <div class="container px-5">
             <div class="text-white-50 small">
                 <div id="copyright-text" class="mb-2"></div>
-                <a id="github-link" href="https://github.com/difanguo">Github</a>
+                <a id="github-link" href="https://github.com/guo-difan">Github</a>
                 <span class="mx-1">&middot;</span>
-                <a id="license-link" href="https://github.com/difanguo/difanguo.github.io/blob/main/LICENSE">License</a>
+                <a id="license-link" href="https://github.com/guo-difan/guo-difan.github.io/blob/main/LICENSE">License</a>
             </div>
         </div>
     </footer>
@@ -192,6 +212,9 @@
         document.addEventListener('DOMContentLoaded', function() {
             // Load news content from contents/news.md
             loadMarkdownContent('news-md', 'contents/news.md');
+            
+            // Load funding from contents/funding.md
+            loadMarkdownContent('funding-md', 'contents/funding.md');
             
             // Load conferences from contents/conference.md
             loadMarkdownContent('conference-md', 'contents/conference.md');
