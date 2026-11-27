@@ -6,7 +6,7 @@ Human-Computer Interaction
 
 Computational Communication
 
-Journalism Studies
+Digital Journalism
 
 Health Communication
 
