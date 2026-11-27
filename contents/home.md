@@ -2,11 +2,11 @@ Assistant Professor, School of Journalism and Communication, South China Univers
 
 #### Research Interests
 
-Human-Machine Communication 
+Human-Computer Interaction
 
-Computational Communication 
+Computational Communication
 
-Digital Journalism 
+Journalism Studies
 
 Health Communication
 
@@ -17,7 +17,7 @@ Joint Ph.D., School of Communication and Information, Nanyang Technological Univ
 
 #### Contact
 
-[Orcid](https://orcid.org/0000-0002-0048-985X)   
-[Google Scholar](https://scholar.google.com/citations?user=qoUv7vYAAAAJ&hl=en&oi=ao)   
+[Orcid](https://orcid.org/0000-0002-0048-985X)  
+[Google Scholar](https://scholar.google.com/citations?user=qoUv7vYAAAAJ&hl=en&oi=ao)  
 Email: difan@scut.edu.cn
 
