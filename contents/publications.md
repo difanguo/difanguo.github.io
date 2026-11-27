@@ -1,6 +1,6 @@
 #### English Journal Papers
 
-\[24] **Guo, D.**,Guo, D., Xu, J., Zhang, X., \& Feng, J. (2026). “Temporarily Forgetting Stress”: Exploring the Multimodal Features and Audience Experience of AI-Generated Psychological Healing Videos. ***Health Communication***, 1-14. **(SSCI Q1)**
+\[24] **Guo, D.**, Xu, J., Zhang, X., \& Feng, J. (2026). “Temporarily Forgetting Stress”: Exploring the Multimodal Features and Audience Experience of AI-Generated Psychological Healing Videos. ***Health Communication***, 1-14. **(SSCI Q1)**
 
 \[23] **Guo, D.**, Ren, J., Kim, H. K., \& Xu, J. (2026). "See How I Did It": Embodied Health Experiences Shared by Cancer Patients on Douyin. ***Health Communication***, 41(1), 16-27. **(SSCI Q1)**
 

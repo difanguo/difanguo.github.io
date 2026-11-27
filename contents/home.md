@@ -2,11 +2,11 @@ Assistant Professor, School of Journalism and Communication, South China Univers
 
 #### Research Interests
 
-Human-Computer Interaction
+Human-Computer Interaction  
 
-Computational Communication
+Computational Communication  
 
-Digital Journalism
+Digital Journalism  
 
 Health Communication
 
